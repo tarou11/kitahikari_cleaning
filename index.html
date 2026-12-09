@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>北光クリーニング｜旭川市春光の地域密着クリーニング店</title>
+<meta name="claude:search" content="旭川市春光の地域密着クリーニング店「北光クリーニング」のランディングページ。店舗紹介、サービス、お客さまの声、店舗情報と地図を掲載。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --sub: #5b6b70;
+    --line: #cfdde0;
+    --bg: #f7fafb;
+    --mincho: "Noto Serif JP", "Yu Mincho", "游明朝", serif;
+    --gothic: "Noto Sans JP", "Hiragino Sans", "Meiryo", sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--gothic);
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 2;
+    letter-spacing: 0.06em;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  /* FV */
+  .fv {
+    position: relative;
+    height: 100vh;
+    height: 100svh;
+    min-height: 620px;
+    background: #cfe3e8 url("images/fv-bg.jpg") center / cover no-repeat;
+    overflow: hidden;
+  }
+  .fv-brand {
+    position: absolute;
+    top: 64px; left: 5vw;
+    writing-mode: vertical-rl;
+    font-family: var(--mincho);
+    font-size: 13px;
+    letter-spacing: 0.4em;
+    line-height: 2;
+    z-index: 2;
+  }
+  .fv-brand span { display: block; margin-top: 12px; font-size: 11px; letter-spacing: 0.3em; }
+  .fv-copy {
+    position: absolute;
+    top: 64px; left: 12vw;
+    writing-mode: vertical-rl;
+    font-family: var(--mincho);
+    font-weight: 400;
+    font-size: clamp(28px, 3.2vw, 46px);
+    line-height: 2.2;
+    letter-spacing: 0.22em;
+    white-space: nowrap;
+    z-index: 2;
+  }
+  .fv-bottom {
+    position: absolute;
+    right: 3vw;
+    bottom: 64px;
+    text-align: left;
+    z-index: 2;
+  }
+  .fv-intro {
+    font-size: clamp(13px, 1.1vw, 15px);
+    line-height: 2.2;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+    margin-bottom: 36px;
+  }
+
+  /* Button */
+  .btn {
+    display: inline-block;
+    min-width: 240px;
+    padding: 18px 40px;
+    background: #000;
+    color: #fff;
+    font-family: var(--mincho);
+    font-size: 15px;
+    letter-spacing: 0.2em;
+    text-align: center;
+    border: 1px solid #000;
+    border-radius: 0;
+    transition: background-color .5s ease, color .5s ease, letter-spacing .5s ease, transform .5s ease;
+  }
+  .btn:hover { background: #fff; color: #000; letter-spacing: 0.28em; transform: translateY(-2px); }
+  .btn-light { background: transparent; color: var(--ink); border-color: var(--ink); }
+  .btn-light:hover { background: var(--ink); color: #fff; }
+
+  /* Sections */
+  section { padding: 180px 8vw; }
+  .sec-label { font-family: var(--mincho); font-size: 12px; letter-spacing: 0.4em; color: var(--sub); margin-bottom: 24px; }
+  .sec-title {
+    font-family: var(--mincho);
+    font-weight: 400;
+    font-size: clamp(24px, 2.6vw, 36px);
+    line-height: 1.8;
+    letter-spacing: 0.14em;
+    margin-bottom: 40px;
+  }
+  .sec-text { font-size: 15px; line-height: 2.4; color: var(--sub); max-width: 520px; }
+  .center { text-align: center; }
+
+  .split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 9vw; align-items: center; }
+  .split.reverse { grid-template-columns: 0.9fr 1.1fr; }
+  .split.reverse .split-img { order: -1; }
+  .split-img img { width: 100%; height: 560px; object-fit: cover; }
+
+  .intro { background: #fff; }
+  .strength-list { margin-top: 40px; display: grid; gap: 28px; }
+  .strength-list li { list-style: none; padding-top: 24px; border-top: 1px solid var(--line); font-size: 15px; line-height: 2.2; color: var(--sub); }
+  .strength-list strong { display: block; font-family: var(--mincho); font-weight: 400; font-size: 18px; color: var(--ink); letter-spacing: 0.12em; margin-bottom: 8px; }
+
+  .history { background: #fff; }
+  .timeline { margin-top: 32px; border-left: 1px solid var(--line); padding-left: 28px; }
+  .timeline li { list-style: none; margin-bottom: 26px; font-size: 15px; color: var(--sub); position: relative; }
+  .timeline li::before { content: ""; position: absolute; left: -33px; top: 10px; width: 9px; height: 9px; border-radius: 50%; background: var(--ink); }
+  .timeline b { display: block; font-family: var(--mincho); font-weight: 400; color: var(--ink); letter-spacing: 0.12em; font-size: 17px; }
+
+  .service { background: #fff; }
+  .badge { display: inline-block; font-size: 12px; letter-spacing: 0.3em; color: var(--sub); border: 1px solid var(--line); padding: 6px 16px; margin-bottom: 24px; }
+
+  .proposal { background: var(--bg); }
+  .proposal-inner { max-width: 760px; margin: 0 auto; text-align: center; }
+  .proposal-box { margin-top: 40px; padding: 56px; border: 1px solid var(--line); background: #fff; text-align: left; }
+  .proposal-box h3 { font-family: var(--mincho); font-weight: 400; font-size: 22px; letter-spacing: 0.12em; line-height: 1.9; margin-bottom: 24px; text-align: center; }
+  .proposal-box p { font-size: 15px; color: var(--sub); line-height: 2.3; }
+  .proposal-box ul { margin-top: 24px; padding: 0; }
+  .proposal-box li { list-style: none; font-size: 15px; color: var(--sub); padding: 12px 0; border-bottom: 1px dotted var(--line); }
+
+  .reviews { background: var(--bg); }
+  .review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 60px; }
+  .review { background: #fff; padding: 48px 44px; border: 1px solid var(--line); }
+  .stars { letter-spacing: 0.2em; font-size: 14px; margin-bottom: 20px; }
+  .review p { font-family: var(--mincho); font-size: 16px; line-height: 2.2; letter-spacing: 0.08em; }
+
+  .info { background: #fff; }
+  .info-table { width: 100%; max-width: 760px; margin: 40px auto 0; border-collapse: collapse; }
+  .info-table th, .info-table td { padding: 22px 16px; border-bottom: 1px solid var(--line); text-align: left; font-size: 15px; vertical-align: top; }
+  .info-table th { width: 180px; font-family: var(--mincho); font-weight: 400; color: var(--sub); letter-spacing: 0.12em; }
+  .info-table a { border-bottom: 1px solid var(--line); transition: color .4s ease, border-color .4s ease; }
+  .info-table a:hover { color: var(--sub); border-color: var(--ink); }
+
+  .map-wrap { margin-top: 80px; }
+  .map-wrap iframe { width: 100%; height: 460px; display: block; }
+  .map-action { margin-top: 28px; text-align: center; }
+
+  footer { padding: 56px 8vw; text-align: center; font-family: var(--mincho); font-size: 12px; letter-spacing: 0.3em; color: var(--sub); background: var(--bg); border-top: 1px solid var(--line); }
+
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 1.2s ease, transform 1.2s ease; }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    section { padding: 120px 7vw; }
+    .split, .split.reverse { grid-template-columns: 1fr; gap: 48px; }
+    .split.reverse .split-img { order: 0; }
+    .split-img img { height: 380px; }
+    .review-grid { grid-template-columns: 1fr; }
+    .proposal-box { padding: 40px 28px; }
+  }
+  @media (max-width: 640px) {
+    .fv-brand { top: 40px; left: 4vw; font-size: 11px; }
+    .fv-brand span { font-size: 10px; }
+    .fv-copy { top: 40px; left: 13vw; font-size: 26px; line-height: 2; letter-spacing: 0.16em; }
+    .fv-bottom { right: 6vw; bottom: 48px; }
+    .fv-intro { font-size: 12px; line-height: 2; margin-bottom: 24px; }
+    .btn { min-width: 200px; padding: 16px 24px; font-size: 14px; }
+    .info-table th { width: 110px; font-size: 14px; }
+    .info-table td { font-size: 14px; }
+    .map-wrap iframe { height: 320px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="fv">
+  <div class="fv-brand">
+    北光クリーニング
+    <span>昭和39年創業</span>
+  </div>
+  <h1 class="fv-copy">清潔を、手仕事で、<br>暮らしのそばへ。</h1>
+  <div class="fv-bottom">
+    <p class="fv-intro">
+      旭川市春光の地域密着クリーニング店。<br>
+      創業50年以上の経験と、国家資格を持つ<br>
+      クリーニング師が一着一着丁寧に仕上げます。
+    </p>
+    <a href="#info" class="btn">店舗情報を見る</a>
+  </div>
+</div>
+
+<section class="intro">
+  <div class="split reveal">
+    <div>
+      <p class="sec-label">ABOUT</p>
+      <h2 class="sec-title">地域の暮らしに<br>寄り添う<br>クリーニング店</h2>
+      <p class="sec-text">
+        北光クリーニングは、旭川市春光の地域に根ざしたクリーニング店です。
+        長年にわたり培ってきた信頼と実績を背景に、<br>
+        迅速かつ丁寧な対応を心がけ、ひとつひとつの衣類と向き合ってきました。
+      </p>
+      <ul class="strength-list">
+        <li><strong>地域密着の高品質サービス</strong>地域の皆さまからの信頼と実績を土台に、<br>丁寧な仕上がりを大切にしています。</li>
+        <li><strong>迅速で丁寧な対応</strong>お預かりから仕上がりまで、<br>一つ一つのお声に丁寧にお応えします。</li>
+      </ul>
+    </div>
+    <div class="split-img">
+      <img src="images/section1.jpg" alt="北光クリーニングの仕上がりイメージ" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="service">
+  <div class="split reverse reveal">
+    <div class="split-img">
+      <img src="images/section2.jpg" alt="クリーニング品の集配サービス" loading="lazy">
+    </div>
+    <div>
+      <p class="sec-label">RECOMMENDED</p>
+      <span class="badge">一押しのサービス</span>
+      <h2 class="sec-title">ご自宅まで、<br>無料でお届け</h2>
+      <p class="sec-text">
+        創業50年以上の経験と、国家資格を持つクリーニング師による高い技術力。<br>
+        そのうえで、クリーニング品の集配を自宅まで無料で承っています。<br>
+        お忙しい方やお出かけが難しい方も、気軽にご利用いただけます。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="history">
+  <div class="split reveal">
+    <div>
+      <p class="sec-label">HISTORY</p>
+      <h2 class="sec-title">創業者の情熱が<br>今につながっています</h2>
+      <p class="sec-text">
+        1964年、別の地で小さなクリーニング店として創業しました。<br>
+        創業者の情熱と努力を支えに、<br>
+        地域の皆さまの衣類を預かり続けてきました。
+      </p>
+      <ol class="timeline">
+        <li><b>1964年</b>別の地で小さなクリーニング店として創業</li>
+        <li><b>1970年</b>法人化</li>
+        <li><b>現在</b>旭川市春光に店舗を構え、<br>地域の皆さまに高品質なサービスを提供</li>
+      </ol>
+    </div>
+    <div class="split-img">
+      <img src="images/section3.jpg" alt="丁寧な手仕事のイメージ" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="proposal">
+  <div class="proposal-inner reveal">
+    <p class="sec-label">PROPOSAL</p>
+    <h2 class="sec-title">有ればいいなと思う<br>サービス</h2>
+    <div class="proposal-box">
+      <h3>ご近所限定<br>「季節の変わり目・おまとめドアTOドア引き取りサポート」</h3>
+      <p>
+        春光エリアのシニアの方や、お一人暮らしの方に向けた、ご近所限定のサービスです。
+        季節の変わり目に、冬物や夏物の衣類をまとめてご自宅からお預かりし、
+        仕上がりまでお届けします。<br>
+        重い衣類を運ぶ手間を減らし、暮らしの負担を少しでも軽くすることを目指しています。
+      </p>
+      <ul>
+        <li>季節の衣替えを、まとめてお任せ</li>
+        <li>ご自宅までの引き取り・お届け</li>
+        <li>春光エリアのご近所の方に向けた限定サービス</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="reveal center">
+    <p class="sec-label">VOICE</p>
+    <h2 class="sec-title">お客さまの声</h2>
+  </div>
+  <div class="review-grid reveal">
+    <div class="review">
+      <p class="stars">★★★★★</p>
+      <p>素晴らしい技術です。<br>多店舗展開しているクリーニング屋さんとは全く違います。<br>大切な服はこちらにお願いしています。</p>
+    </div>
+    <div class="review">
+      <p class="stars">★★★★★</p>
+      <p>素晴らしい技術のあるクリーニング屋さんです!</p>
+    </div>
+  </div>
+</section>
+
+<section class="info" id="info">
+  <div class="reveal center">
+    <p class="sec-label">INFORMATION</p>
+    <h2 class="sec-title">店舗情報</h2>
+  </div>
+  <table class="info-table reveal">
+    <tr><th>店名</th><td>北光クリーニング</td></tr>
+    <tr><th>住所</th><td>北海道旭川市春光5条5丁目1-6</td></tr>
+    <tr><th>電話番号</th><td><a href="tel:0166512562">(0166) 51-2562</a></td></tr>
+    <tr><th>定休日</th><td>日曜日</td></tr>
+    <tr><th>SNS</th><td><a href="https://www.instagram.com/hokko_creaning_okada/" target="_blank" rel="noopener">Instagram</a></td></tr>
+    <tr><th>お問い合わせ</th><td><a href="https://www.instagram.com/hokko_creaning_okada/" target="_blank" rel="noopener">Instagramのメッセージより</a></td></tr>
+  </table>
+  <div class="map-wrap reveal">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2879.6368039656004!2d142.35999457569778!3d43.80114894285021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f0ce44a0d13e963%3A0x5fff3c4b620f6c73!2z5YyX5YWJ44Kv44Oq44O844OL44Oz44Kw!5e0!3m2!1sja!2sjp!4v1796778542382!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <div class="map-action">
+      <a href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E6%97%AD%E5%B7%9D%E5%B8%82%E6%98%A5%E5%85%895%E6%9D%A15%E4%B8%81%E7%9B%AE1-6" target="_blank" rel="noopener" class="btn btn-light">地図を開く</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 北光クリーニング</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
